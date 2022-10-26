@@ -14,3 +14,10 @@
 ## Site map
 
 ## Libraries & technologies
+
+## Content galaxies sources
+
+- https://www.britannica.com/topic/list-of-galaxies-and-galaxy-clusters-2056030
+- https://en.wikipedia.org/wiki/List_of_galaxies
+- https://littleastronomy.com/galaxy-names/
+- https://www.jagranjosh.com/general-knowledge/list-of-known-galaxies-in-the-universe-1544599954-1
