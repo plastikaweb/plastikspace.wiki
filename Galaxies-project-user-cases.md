@@ -1,3 +1,5 @@
+# User cases
+
 - As a user, I should be able to see a list of galaxies.
 - As a user, I should be able to filter the list of galaxies by name.
 - As a user, I should be able to order the list of galaxies by name or distance.
