@@ -1,4 +1,4 @@
-# User cases
+## User cases
 
 - As a user, I should be able to see a list of galaxies.
 - As a user, I should be able to filter the list of galaxies by name.
@@ -10,3 +10,7 @@
 - As a registered user, I should be able to update a galaxy register.
 - As a registered user, I should be able to delete a galaxy register.
 - As a registered user, I should be able to add a galaxy register.
+
+## Site map
+
+## Libraries & technologies
