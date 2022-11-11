@@ -3,23 +3,31 @@
 - As a user, I should be able to see a list of images.
 - As a user, I should be able to filter the list of images by a search key.
 - As a user, I should be able to filter the list by init and end dates.
-- As a user, I should be able to order the list of images by title.
-- As a user, I should be able to order the list of images by date.
+- As a user, I should be able to see pagination buttons with prev & next buttons and from & to record numbers.
+- As a user, I should be able to see total pagination records.
 
 ***
 
 
-- As a user, I should be able to see the details of a picture (a unique URL or a dialog or a panel on the same table).
+- As a user, I should be able to see the details of a picture (a unique URL or a dialog, or a panel on the same table).
 
 
 ***
 
 
-- As a user, I should be able to see the reason why this app.
-- As a user, I should be able to see any legal information about the app's contents.
+- As a user, I should be able to see the reason why this app as a F.A.Q.
+- As a user, I should be able to see the personal info about me page.
 
 
 ## Site map
+
+## Pages
+
+### Search
+
+### FAQ
+
+### About me
 
 ## Libraries & technologies
 
