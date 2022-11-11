@@ -1,1 +1,1 @@
-## [Galaxies](https://github.com/plastikaweb/plastikspace/wiki/Galaxies-project)
+## [NASA Image library](https://github.com/plastikaweb/plastikspace/wiki/nasa-image-library-project)
