@@ -24,6 +24,7 @@
 ### Search
 
 ![search page](images/search.png)
+![search no results page](images/search-no-results.png)
 
 #### Elements
 
@@ -48,10 +49,27 @@
         - 1 to 100 of total records count label
     - with no results:
       - message "Please use the filters to find something"
+      - some icon to represent no results
 
 ### FAQ
 
+![faq page](images/FAQ.png)
+
+- title: F.A.Q.
+- list of faqs and answers (use an expansion panel)
+
 ### About me
+
+![about page](images/about.png)
+
+- title: About me
+- picture of me
+- name: Carlos Matheu Armengol
+- short description: a short description, 3 lines.
+- links:
+  - plastikaweb
+  - cv
+  - email
 
 ## Libraries & technologies
 
