@@ -1,5 +1,18 @@
 # NASA Image Library Analysis
 
+- [NASA Image Library Analysis](#nasa-image-library-analysis)
+  - [User cases](#user-cases)
+  - [Site map](#site-map)
+  - [Pages](#pages)
+    - [Search](#search)
+      - [Elements](#elements)
+    - [FAQ](#faq)
+      - [Elements](#elements-1)
+    - [About me](#about-me)
+      - [Elements](#elements-2)
+  - [Libraries & technologies](#libraries--technologies)
+  - [Content sources](#content-sources)
+
 ## User cases
 
 - As a user, I should be able to see a list of images.
@@ -55,12 +68,16 @@
 
 ![faq page](images/FAQ.png)
 
+#### Elements
+
 - title: F.A.Q.
 - list of faqs and answers (use an expansion panel)
 
 ### About me
 
 ![about page](images/about.png)
+
+#### Elements
 
 - title: About me
 - picture of me
