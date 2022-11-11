@@ -23,6 +23,13 @@
 
 ## Libraries & technologies
 
+- Angular 14 / 15
+- Nx 14
+- @ngrx 14
+- angular material 14 / 15
+- tailwind 3
+- ngx-formly
+
 ## Content sources
 
 - https://api.nasa.gov/ && https://images.nasa.gov/docs/images.nasa.gov_api_docs.pdf
