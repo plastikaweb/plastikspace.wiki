@@ -1,13 +1,15 @@
 ## User cases
 
-- As a user, I should be able to see a list of galaxies.
-- As a user, I should be able to filter the list of galaxies by name.
-- As a user, I should be able to order the list of galaxies by name or distance.
+- As a user, I should be able to see a list of images.
+- As a user, I should be able to filter the list of images by a search key.
+- As a user, I should be able to filter the list by init and end dates.
+- As a user, I should be able to order the list of images by title.
+- As a user, I should be able to order the list of images by date.
 
 ***
 
 
-- As a user, I should be able to see the details of a galaxy.
+- As a user, I should be able to see the details of a picture (a unique URL or a dialog or a panel on the same table).
 
 
 ***
