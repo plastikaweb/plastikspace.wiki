@@ -19,14 +19,6 @@
 - As a user, I should be able to see any legal information about the app's contents.
 
 
-***
-
-
-- As a registered user, I should be able to login into the app's admin.
-- As a registered user, I should be able to update a galaxy register.
-- As a registered user, I should be able to delete a galaxy register.
-- As a registered user, I should be able to add a galaxy register.
-
 ## Site map
 
 ## Libraries & technologies
