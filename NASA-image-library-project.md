@@ -32,8 +32,6 @@
 
 ## Content sources
 
-- https://api.nasa.gov/ && https://images.nasa.gov/docs/images.nasa.gov_api_docs.pdf
-- https://www.britannica.com/topic/list-of-galaxies-and-galaxy-clusters-2056030
-- https://en.wikipedia.org/wiki/List_of_galaxies
-- https://littleastronomy.com/galaxy-names/
-- https://www.jagranjosh.com/general-knowledge/list-of-known-galaxies-in-the-universe-1544599954-1
+- https://api.nasa.gov/
+- https://images.nasa.gov/docs/images.nasa.gov_api_docs.pdf
+- https://wilsjame.github.io/how-to-nasa/
