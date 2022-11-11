@@ -32,6 +32,10 @@
 
 ## Site map
 
+<https://www.gloomaps.com/9isVRss2mp>
+
+![sitemap](images/sitemap.png)
+
 ## Pages
 
 ### Search
