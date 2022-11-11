@@ -1,1 +1,3 @@
-## [NASA Image library](https://github.com/plastikaweb/plastikspace/wiki/nasa-image-library-project)
+# List of projects
+
+## [NASA Image library](nasa-image-library-project)

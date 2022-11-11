@@ -1,3 +1,5 @@
+# NASA Image Library Analysis
+
 ## User cases
 
 - As a user, I should be able to see a list of images.
@@ -8,22 +10,44 @@
 
 ***
 
-
 - As a user, I should be able to see the details of a picture (a unique URL or a dialog, or a panel on the same table).
-
 
 ***
 
-
 - As a user, I should be able to see the reason why this app as a F.A.Q.
 - As a user, I should be able to see the personal info about me page.
-
 
 ## Site map
 
 ## Pages
 
 ### Search
+
+![search page](images/search.png)
+
+#### Elements
+
+- title: Search Pictures
+- filtering
+  - text
+  - from to dates
+  - reset button
+- if no filters are applied:
+  - message "Please use the filters to find something"
+- if filters are applied:
+  - with results:
+    - table
+      - fields
+        - image (preview of image): html img tag
+        - title: text
+        - date: Date
+        - location: text
+      - pagination:
+        - previous button
+        - next button
+        - 1 to 100 of total records count label
+    - with no results:
+      - message "Please use the filters to find something"
 
 ### FAQ
 
@@ -40,6 +64,6 @@
 
 ## Content sources
 
-- https://api.nasa.gov/
-- https://images.nasa.gov/docs/images.nasa.gov_api_docs.pdf
-- https://wilsjame.github.io/how-to-nasa/
+- <https://api.nasa.gov/>
+- <https://images.nasa.gov/docs/images.nasa.gov_api_docs.pdf>
+- <https://wilsjame.github.io/how-to-nasa/>
