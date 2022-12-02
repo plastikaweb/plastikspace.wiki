@@ -6,11 +6,16 @@
   - [Pages](#pages)
     - [Search](#search)
       - [Elements](#elements)
+      - [Table View](#table-view)
+      - [Cards View](#cards-view)
+      - [No results](#no-results)
+      - [Image detail](#image-detail)
+        - [Elements](#elements-1)
     - [FAQ](#faq)
-      - [Elements](#elements-1)
-    - [About me](#about-me)
       - [Elements](#elements-2)
-  - [Libraries & technologies](#libraries--technologies)
+    - [External links](#external-links)
+      - [Elements](#elements-3)
+  - [Libraries \& technologies](#libraries--technologies)
   - [Content sources](#content-sources)
 
 ## User cases
@@ -29,6 +34,7 @@
 
 - As a user, I should be able to see the reason why this app as a F.A.Q.
 - As a user, I should be able to see the personal info about me page.
+- As a user, I should be able to have external links to related repository in Github.
 
 ## Site map
 
@@ -40,9 +46,6 @@
 
 ### Search
 
-![search page](images/search.png)
-![search no results page](images/search-no-results.png)
-
 #### Elements
 
 - title: Search Pictures
@@ -50,8 +53,13 @@
   - text
   - from to dates
   - reset button
-- if no filters are applied:
-  - message "Please use the filters to find something"
+- view selector
+  - a selector to switch from table to cards view
+
+#### Table View
+
+![search table page](images/search-table.png)
+
 - if filters are applied:
   - with results:
     - table
@@ -60,44 +68,98 @@
         - title: text
         - date: Date
         - location: text
+        - author: text
       - pagination:
         - previous button
         - next button
         - 1 to 100 of total records count label
-    - with no results:
-      - message "Please use the filters to find something"
-      - some icon to represent no results
+
+#### Cards View
+
+![search cards page](images/search-cards.png)
+
+- if filters are applied:
+  - with results:
+    - cards list
+      - fields
+        - image (preview of image): html img tag
+        - title: text
+        - date: Date
+        - location: text
+        - author: text
+      - pagination:
+        no pagination, load on scroll
+
+#### No results
+
+![search no results page](images/search-no-results.png)
+
+- if no filters are applied:
+  - message "Please use the filters to find something"
+- if filters are applied:
+  - with no results:
+    - message "Please use the filters to find something"
+    - some icon to represent no results
+
+#### Image detail
+
+![detail page](images/detail.png)
+
+Dialog with big image and background overflow.
+
+##### Elements
+
+- dialog
+  - close Button
+  - title
+  - image
+  - back 6 forward icon buttons
+  - date
+  - author
+  - description (brief)
 
 ### FAQ
 
-![faq page](images/FAQ.png)
+![faq page](images/faq.png)
 
 #### Elements
 
 - title: F.A.Q.
 - list of faqs and answers (use an expansion panel)
+- Use this [list of questions/answers](faqs)
 
-### About me
+### External links
 
-![about page](images/about.png)
+![links page](images/links.png)
+
+A list of external links with:
+
+- icon
+- name & link
+- brief description (one line)
 
 #### Elements
 
-- title: About me
-- picture of me
-- name: Carlos Matheu Armengol
-- short description: a short description, 3 lines.
-- links:
-  - plastikaweb
-  - cv
+- Plastikspace repository
+  - link
+  - link to wiki
+  - link to github project
+
+- Carlos Matheu Armengol
+  - brief description of me
+  - link web
+  - link CV
+  - link linkedin
+  - link github
+  - link gitlab
   - email
 
 ## Libraries & technologies
 
-- Angular 14 / 15
-- Nx 14
-- @ngrx 14
-- angular material 14 / 15
+- Angular 15
+- Nx 15
+- @ngrx 15
+- angular material 15
 - tailwind 3
 - ngx-formly
 
