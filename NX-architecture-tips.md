@@ -11,3 +11,12 @@ For the grouping of related building blocks, simple barrels are ideal for small 
 - use whole barrels **when possible** to export always related classes and import as an array. (pàgin. 11).
 - define paths in tsconfig file to import elements with short, pretty, and descriptive naming.
 
+## Routing and Lazy Loading
+> “The Angular team recommends to use this providers array with caution and to favor providedIn: 'root' instead. As already mentioned in a previous chapter, also providedIn: 'root' allows for lazy loading. If you just use a services provided with providedIn: 'root' in lazy parts of your application, they will only be loaded together with them.
+
+> However, there is one situation where providedIn: 'root' does not work and hence the providers array shown is needed, namely if you need to pass a configuration to a library. I’ve already indicated this in the above example by passing a config object to my custom provideBookingDomain."
+
+- use lazy loading of components.
+- set ngrx as provider for bootstrapping apps.
+- set ngrx as provider for lazy loaded slices.
+
