@@ -33,5 +33,11 @@ For the grouping of related building blocks, simple barrels are ideal for small 
 
 <img width="840" alt="Captura de pantalla 2023-01-01 a les 16 35 14" src="https://user-images.githubusercontent.com/5324001/210176390-bcaabbd2-5259-4b92-85d8-f73a95cc6fca.png">
 
+## Domains are Modelled Separately
 
+Each model is only valid for a specific area:
+
+> “This is the key for decoupling domains from each other. While this might lead to redundancies, very often it doesn’t because each domain has a very unique perspective to its entities.”
+
+> “This approach prevents the creation of a single confusing model that attempts to describe the whole world. Such models have too many interdependencies that make decoupling and subdividing impossible.”
 
