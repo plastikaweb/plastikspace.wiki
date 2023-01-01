@@ -20,3 +20,11 @@ For the grouping of related building blocks, simple barrels are ideal for small 
 - set ngrx as provider for bootstrapping apps.
 - set ngrx as provider for lazy loaded slices.
 
+## Migrating for Angular Standalone Components
+
+> "Feature libraries contain smart components that implement use cases, while UI libraries house reusable dump components. Domain libraries encapsulate the client-side domain model and services that operate on it, and utility libraries group general utility functions."
+
+> “With the linting rules mentioned, it can now be ensured that each layer may only access the layers below it. Access to other domains can also be prevented. Libraries from the Booking area are therefore not allowed to access libraries in Boarding. If you want to use certain constructs across domains, they should be placed in the shared area, for example.”
+
+
+
