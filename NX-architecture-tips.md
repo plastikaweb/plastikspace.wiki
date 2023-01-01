@@ -27,4 +27,11 @@ For the grouping of related building blocks, simple barrels are ideal for small 
 > “With the linting rules mentioned, it can now be ensured that each layer may only access the layers below it. Access to other domains can also be prevented. Libraries from the Booking area are therefore not allowed to access libraries in Boarding. If you want to use certain constructs across domains, they should be placed in the shared area, for example.”
 
 
+<img width="542" alt="Captura de pantalla 2023-01-01 a les 16 32 41" src="https://user-images.githubusercontent.com/5324001/210176347-1191196b-95cb-470c-bcfa-ea333e3dee35.png">
+
+<img width="306" alt="Captura de pantalla 2023-01-01 a les 16 34 06" src="https://user-images.githubusercontent.com/5324001/210176377-596ad2df-9a3a-4e31-a408-1a11a3391fa2.png">
+
+<img width="840" alt="Captura de pantalla 2023-01-01 a les 16 35 14" src="https://user-images.githubusercontent.com/5324001/210176390-bcaabbd2-5259-4b92-85d8-f73a95cc6fca.png">
+
+
 
