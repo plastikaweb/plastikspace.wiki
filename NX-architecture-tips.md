@@ -1,4 +1,4 @@
-Extracted from "Lightweight Angular with Standalone Components" by Manfred Steyer. (https://www.angulararchitects.io)
+Extracted from "Lightweight Angular with Standalone Components" and “Enterprise Angular: Micro Frontends and Moduliths with Angular” (https://www.angulararchitects.io)
 Take a look at https://github.com/manfredsteyer/demo-nx-standalone for code.
 
 ## Architecture with Standalone Components
