@@ -15,9 +15,9 @@ For the grouping of related building blocks, simple barrels are ideal for small 
 - define paths in tsconfig file to import elements with short, pretty, and descriptive naming.
 
 ## Routing and Lazy Loading
-> “The Angular team recommends to use this providers array with caution and to favor providedIn: 'root' instead. As already mentioned in a previous chapter, also providedIn: 'root' allows for lazy loading. If you just use a services provided with providedIn: 'root' in lazy parts of your application, they will only be loaded together with them.
+> “The Angular team recommends using this providers array with caution and to favor providedIn: 'root' instead. As already mentioned in a previous chapter, also providedIn: 'root' allows for lazy loading. If you just use a service provided with providedIn: 'root' in lazy parts of your application, they will only be loaded together with them.
 
-> However, there is one situation where providedIn: 'root' does not work and hence the providers array shown is needed, namely if you need to pass a configuration to a library. I’ve already indicated this in the above example by passing a config object to my custom provideBookingDomain."
+> However, there is one situation where providedIn: 'root' does not work, and hence the providers array shown is needed, namely if you need to pass a configuration to a library. I’ve already indicated this in the above example by passing a config object to my custom provideBookingDomain."
 
 - use lazy loading of components.
 - set ngrx as provider for bootstrapping apps.
@@ -40,7 +40,66 @@ For the grouping of related building blocks, simple barrels are ideal for small 
 
 Each model is only valid for a specific area:
 
-> “This is the key for decoupling domains from each other. While this might lead to redundancies, very often it doesn’t because each domain has a very unique perspective to its entities.”
+> “This is the key to decoupling domains from each other. While this might lead to redundancies, very often it doesn’t because each domain has a very unique perspective to its entities.”
 
 > “This approach prevents the creation of a single confusing model that attempts to describe the whole world. Such models have too many interdependencies that make decoupling and subdividing impossible.”
+
+- NX puts all apps into an apps folder and the libraries into libs.
+- each domain is represented by a subfolder.
+- everything that is shared across different folders goes into a /shared folder.
+- we use prefixes (feature, util, etc) to denote the layer a specific library is a part of.
+
+### Categories for Libraries
+
+To reduce the cognitive load, the Nx team recommends categorizing libraries as follows:
+
+- feature: Implements a use case with smart components 
+- data-access: Implements data accesses, e.g. via HTTP or WebSockets 
+- ui: Provides use case-agnostic and thus reusable components (dumb components) 
+- util: Provides helper functions
+
+Please note the separation between smart and dumb components. Smart components within feature libraries are use case-specific. An example is a component that enables a product search.
+
+On the contrary, dumb components do not know the current use case. They receive data via inputs, display it in a specific way, and issue events. Such presentational components “just” help to implement use cases and hence they are reusable. An example is a date-time picker, which is unaware of which use case it supports. Hence, it is available within all use cases dealing with dates.
+
+In addition to this, I also use the following categories:
+
+- shell: For an application that has multiple domains, a shell provides the entry point for a domain 
+- api: Provides functionalities exposed to other domains 
+- domain: Domain logic like calculating additional expenses (not used here), validations or facades for use cases and state management. I will come back to this in the next chapter. 
+
+Each category defines a layer in our architecture matrix. Also, each library gets a prefix telling us to which category and hence layer it belongs. This helps to maintain an overview.
+
+### Access Restrictions for a Solid Architecture
+
+Robust architecture requires limits to interactions between libraries. If there were no limits, we would have a heap of intermingled libraries where each change would affect all the other libraries, clearly negatively affecting maintainability.
+
+Based on DDD, we have a few rules for communication between libraries to ensure consistent layering. For example, **each library may only access libraries from the same domain or shared libraries**.
+
+We also define access restrictions on top of our layers shown in the matrix above. Each layer is only allowed to access layers below. For instance, a feature library can access ui, domain and util libraries.
+
+### Tagging Libraries
+```
+“projects": {
+    "ui": {
+      "tags": ["scope:app"]
+    },
+   “catalog-api": {
+     "tags": ["scope:catalog", "type:api", "name:catalog-api"]
+   },”
+   “catalog-data-access": {
+     "tags": ["scope:catalog", "type:data-access"]
+   },
+   "shared-util-auth": {
+     "tags": ["scope:shared", "type:util"]
+   }
+}
+```
+
+### Defining Linting Rules Based Upon Tags
+
+To enforce access restrictions, Nx comes with its own linting rules. As usual, we configure these rules within .eslintrc.json.
+
+<img width="626" alt="Captura de pantalla 2023-01-02 a les 9 45 12" src="https://user-images.githubusercontent.com/5324001/210209702-3e1a01fd-9774-4ae7-9bf8-fb5ace6be3bb.png">
+
 
