@@ -123,7 +123,8 @@ _https://www.npmjs.com/package/@angular-architects/ddd_
 
 Tags will be defined in a 2-dimensional matrix, with scopes as vertical columns and types as horizontal rows.
 
-<img width="677" alt="Captura de pantalla 2023-01-04 a les 12 48 32" src="https://user-images.githubusercontent.com/5324001/210548778-ac66564f-7674-497b-811c-3c8091e25758.png">
+
+<img width="754" alt="Captura de pantalla 2023-01-04 a les 12 49 47" src="https://user-images.githubusercontent.com/5324001/210548966-3c123e34-fc43-4818-932e-76ceb38b60c2.png">
 
 
 #### Scopes
