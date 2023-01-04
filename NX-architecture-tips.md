@@ -100,6 +100,21 @@ We also define access restrictions on top of our layers shown in the matrix abov
 
 To enforce access restrictions, Nx comes with its own linting rules. As usual, we configure these rules within .eslintrc.json.
 
+#### Built-in Constraints on Libraries (official NX documentation)
+
+    The following invariants should hold true:
+
+        a lib cannot depend on an app
+        an app-specific library cannot depend on a lib from another app (e.g., "safe/" can only depend on libs from "safe/" or shared libs)
+        a shared library cannot depend on on a app-specific lib (e.g., "common-ui/" cannot depend on "safe/")
+        a ui library cannot depend on a feature library, or a data-access library.
+        a utils library cannot depend on a feature library, data-access library, or a component library.
+        a data-access library cannot depend on a feature library, or a component library.
+        a project cannot have circular dependencies
+        a project that lazy loads another project cannot import it directly.
+
+
+
 <img width="626" alt="Captura de pantalla 2023-01-02 a les 9 45 12" src="https://user-images.githubusercontent.com/5324001/210209702-3e1a01fd-9774-4ae7-9bf8-fb5ace6be3bb.png">
 
 _Give a try to @angular-architects/ddd to install some schematics which automate slicing your Nx workspace into domains and layers according to Nrwl's best practices and angular-architects ideas about [client-side DDD with Angular](https://www.softwarearchitekt.at/aktuelles/sustainable-angular-architectures-1/)._
