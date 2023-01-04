@@ -127,15 +127,16 @@ Tags will be defined in a 2-dimensional matrix, with scopes as vertical columns 
 <img width="754" alt="Captura de pantalla 2023-01-04 a les 12 49 47" src="https://user-images.githubusercontent.com/5324001/210548966-3c123e34-fc43-4818-932e-76ceb38b60c2.png">
 
 
-#### Scopes
+##### Scopes
 
-Each application, core, or shared module.
+- each main app in the repo name.
+- core
+- shared
 
-#### Types
-
-The type of content of a module:
+##### Types
 
 - app
-- shared
+- feature
+- data-access
 - util
-- 
+- ui
