@@ -115,6 +115,8 @@ To enforce access restrictions, Nx comes with its own linting rules. As usual, w
 
 <img width="626" alt="Captura de pantalla 2023-01-02 a les 9 45 12" src="https://user-images.githubusercontent.com/5324001/210209702-3e1a01fd-9774-4ae7-9bf8-fb5ace6be3bb.png">
 
+See https://nx.dev/core-features/enforce-project-boundaries#tags 
+
 _Give a try to @angular-architects/ddd to install some schematics which automate slicing your Nx workspace into domains and layers according to Nrwl's best practices and angular-architects ideas about [client-side DDD with Angular](https://www.softwarearchitekt.at/aktuelles/sustainable-angular-architectures-1/)._
 
 _https://www.npmjs.com/package/@angular-architects/ddd_
