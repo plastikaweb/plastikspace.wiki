@@ -15,9 +15,9 @@ For the grouping of related building blocks, simple barrels are ideal for small 
 - define paths in tsconfig file to import elements with short, pretty, and descriptive naming.
 
 ## Routing and Lazy Loading
-> “The Angular team recommends using this providers array with caution and to favor providedIn: 'root' instead. As already mentioned in a previous chapter, also providedIn: 'root' allows for lazy loading. If you just use a service provided with providedIn: 'root' in lazy parts of your application, they will only be loaded together with them.
+> “The Angular team recommends using this providers array with caution and favoring providedIn: 'root' instead. As already mentioned in a previous chapter, also providedIn: 'root' allows for lazy loading. If you just use a service provided with providedIn: 'root' in lazy parts of your application, they will only be loaded together with them.
 
-> However, there is one situation where providedIn: 'root' does not work, and hence the providers array shown is needed, namely if you need to pass a configuration to a library. I’ve already indicated this in the above example by passing a config object to my custom provideBookingDomain."
+> However, there is one situation where providedIn: 'root' does not work, and hence the providers array shown is needed, namely if you need to pass a configuration to a library. I’ve already indicated this in the above example by giving a config object to my custom provideBookingDomain."
 
 - use lazy loading of components.
 - set ngrx as provider for bootstrapping apps.
@@ -66,7 +66,7 @@ In addition to this, I also use the following categories:
 
 - shell: For an application that has multiple domains, a shell provides the entry point for a domain 
 - api: Provides functionalities exposed to other domains 
-- domain: Domain logic like calculating additional expenses (not used here), validations or facades for use cases and state management. I will come back to this in the next chapter. 
+- domain: Domain logic like calculating additional expenses (not used here), validations or facades for use cases, and state management. I will come back to this in the next chapter. 
 
 Each category defines a layer in our architecture matrix. Also, each library gets a prefix telling us to which category and hence layer it belongs. This helps to maintain an overview.
 
@@ -76,7 +76,7 @@ Robust architecture requires limits to interactions between libraries. If there 
 
 Based on DDD, we have a few rules for communication between libraries to ensure consistent layering. For example, **each library may only access libraries from the same domain or shared libraries**.
 
-We also define access restrictions on top of our layers shown in the matrix above. Each layer is only allowed to access layers below. For instance, a feature library can access ui, domain and util libraries.
+We also define access restrictions on top of our layers shown in the matrix above. Each layer is only allowed to access the layers below. For instance, a feature library can access UI, domain, and util libraries.
 
 ### Tagging Libraries
 ```
@@ -106,10 +106,10 @@ To enforce access restrictions, Nx comes with its own linting rules. As usual, w
 
         - a lib cannot depend on an app
         - an app-specific library cannot depend on a lib from another app (e.g., "safe/" can only depend on libs from "safe/" or shared libs)
-        - a shared library cannot depend on on a app-specific lib (e.g., "common-ui/" cannot depend on "safe/")
-        - a ui library cannot depend on a feature library, or a data-access library.
-        - a utils library cannot depend on a feature library, data-access library, or a component library.
-        - a data-access library cannot depend on a feature library, or a component library.
+        - a shared library cannot depend on an app-specific lib (e.g., "common-ui/" cannot depend on "safe/")
+        - a ui library cannot depend on a feature library or a data-access library.
+        - a utils library cannot depend on a feature library, data-access library, or component library.
+        - a data-access library cannot depend on a feature library or a component library.
         - a project cannot have circular dependencies
         - a project that lazy loads another project cannot import it directly.
 
@@ -120,3 +120,21 @@ See https://nx.dev/core-features/enforce-project-boundaries#tags
 _Give a try to @angular-architects/ddd to install some schematics which automate slicing your Nx workspace into domains and layers according to Nrwl's best practices and angular-architects ideas about [client-side DDD with Angular](https://www.softwarearchitekt.at/aktuelles/sustainable-angular-architectures-1/)._
 
 _https://www.npmjs.com/package/@angular-architects/ddd_
+
+Tags will be defined in a 2-dimensional matrix, with scopes as vertical columns and types as horizontal rows.
+
+<img width="677" alt="Captura de pantalla 2023-01-04 a les 12 48 32" src="https://user-images.githubusercontent.com/5324001/210548778-ac66564f-7674-497b-811c-3c8091e25758.png">
+
+
+#### Scopes
+
+Each application, core, or shared module.
+
+#### Types
+
+The type of content of a module:
+
+- app
+- shared
+- util
+- 
