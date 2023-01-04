@@ -131,6 +131,7 @@ Tags will be defined in a 2-dimensional matrix, with scopes as vertical columns 
 
 - each main app in the repo name.
 - core
+- store
 - shared
 
 ##### Types
