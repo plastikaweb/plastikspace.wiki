@@ -139,5 +139,5 @@ Tags will be defined in a 2-dimensional matrix, with scopes as vertical columns 
 - feature
 - data-access // (store should be here or have its own type?)
 - util
-- ui
+- ~~ui~~
 - assets
