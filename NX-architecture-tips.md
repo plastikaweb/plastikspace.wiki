@@ -14,10 +14,15 @@ For the grouping of related building blocks, simple barrels are ideal for small 
 - use whole barrels **when possible** to export always related classes and import as an array. (pàgin. 11).
 - define paths in tsconfig file to import elements with short, pretty, and descriptive naming.
 
+
 ## Routing and Lazy Loading
 > “The Angular team recommends using this providers array with caution and favoring providedIn: 'root' instead. As already mentioned in a previous chapter, also providedIn: 'root' allows for lazy loading. If you just use a service provided with providedIn: 'root' in lazy parts of your application, they will only be loaded together with them.
 
 > However, there is one situation where providedIn: 'root' does not work, and hence the providers array shown is needed, namely if you need to pass a configuration to a library. I’ve already indicated this in the above example by giving a config object to my custom provideBookingDomain."
+
+> Services that can be used globally should use `providedIn: ‘root’ while component-specific services should be provided directly in that component’s decorator metadata.
+
+> There should be a dedicated *.routes.ts file for each feature / domain as the entrypoint
 
 - use lazy loading of components.
 - set ngrx as provider for bootstrapping apps.
@@ -129,15 +134,31 @@ Tags will be defined in a 2-dimensional matrix, with scopes as vertical columns 
 
 ##### Scopes
 
+    Scope relates to a logical grouping, business use-case, or domain. Examples of scope from our sample application are seatmap, booking, shared, and check-in. They contain libraries that manage a sub-domain of application logic.
+    We recommend using folder structure to denote scope.
+    The following folder structure is an example scope hierarchy used to describe the seatmap feature:
+    shared/
+        seatmap/
+            feature/
+
+    Here, "shared" and "seatmap" are grouping folders, and feature is a library that is nested two levels deep. This offers a clear indication that this feature belongs to a domain of seatmap which is a sub-domain of shared items.
+
+    The tag used in this library would be scope:shared, as this is the top-level scope.
+
 - each main app in the repo name.
 - core
 - shared
 
 ##### Types
 
+Type relates to the contents of the library and indicates its purpose and usage. Examples of types are ui, data-access, and feature.
+We recommend using prefixes and tags to denote type. We recommend limiting the number of types to only the four described in the sections to follow.
+
+The tag for the seatmap feature library as in the previous example would now be scope:shared,type:feature.
+
 - app
-- feature
-- data-access // (store should be here or have its own type?)
-- util
-- ~~ui~~
+- feature: Developers should consider feature libraries as libraries that implement smart UI (with injected services) for specific business use cases or pages in an application.
+- data-access: A data-access library contains services and utilities for interacting with a back-end system. It also includes all the code related to State management.
+- util: A utility library contains common utilities and services used by many libraries and applications.
+- UI: A UI library contains only presentational components.
 - assets
