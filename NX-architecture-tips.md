@@ -162,6 +162,16 @@ We recommend using prefixes and tags to denote type. We recommend limiting the n
 - UI: A UI library contains only presentational components.
 - assets
 
+###### Feature
+
+A feature library contains a set of files that configure a business use case or a page in an application.
+
+Most of the components in such a library are smart components that interact with the NgRx Store. This type of library also contains most of the UI logic, form validation code, etc. Feature libraries are almost always app-specific and are often lazy-loaded.
+
+> Naming Convention
+
+feature (if nested) or feature-* (e.g., feature-shell).
+
 ###### Data Access
 
 Data-access libraries contain REST or webSocket services that function as client-side delegate layers to server tier APIs.
@@ -179,3 +189,66 @@ A UI library is a collection of related presentational components. There are gen
 
 ui (if nested) or ui-* (e.g., ui-buttons)
 
+###### Util
+
+A utility contains common utilities/services used by many libraries. Often there is no ngModule and the library is simply a collection of utilities or pure functions.
+
+> Naming Convention
+
+util (if nested), or util-* (e.g., util-testing)
+
+### Grouping Folders
+
+In our reference structure, the folders libs/booking, libs/check-in, libs/shared, and libs/shared/seatmap are grouping folders. They do not contain anything except other library or grouping folders.
+
+The purpose of these folders is to help with organizing by scope. We recommend grouping libraries together which are (usually) updated together. It helps with minimizing the amount of time a developer spends navigating the folder tree to find the right file.
+
+  apps/
+    booking/
+    check-in/
+  libs/
+    booking/                 <---- grouping folder
+      feature-shell/         <---- library
+
+    check-in/
+      feature-shell/
+
+    shared/                  <---- grouping folder
+      data-access/           <---- library
+
+      seatmap/               <---- grouping folder
+        data-access/         <---- library
+        feature-seatmap/     <---- library
+
+### Sharing Libraries
+
+One of the main advantages of using a monorepo is that there is more visibility into code that can be reused across many different applications. Shared libraries are a great way to save the developer time and effort by reusing a solution to a common problem.
+
+Let’s consider our reference monorepo. The shared-data-access library contains the code needed to communicate with the back-end (For example, the URL prefix). We know that this would be the same for all libs; therefore, we should place this in the shared lib and properly document it so that all projects can use it instead of writing their own versions.
+
+  libs/
+    booking/
+      data-access/           <---- app-specific library
+
+    shared/
+      data-access/           <---- shared library
+
+      seatmap/
+        data-access/         <---- shared library
+        feature-seatmap/     <---- shared library
+
+### Documenting Libraries
+
+The README should identify the library’s purpose and outline the public API for the library. The document may also include other details such as:
+
+    - code owner
+
+    - the library’s usage visualization (dependency-graph)
+
+    - the dependency-constraints (which apps or libraries are authorized to USE this library)
+
+### Module Names
+
+The main module or component for a library must contain the full path (relative to libs) within the filename. e.g. the main module for the library libs/booking/feature-destination would have the module filename as booking-feature-destination.module.ts.
+
+This is the way that the CLI creates the modules and we are recommending that we keep this pattern.
