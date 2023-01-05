@@ -161,3 +161,15 @@ We recommend using prefixes and tags to denote type. We recommend limiting the n
 - util: A utility library contains common utilities and services used by many libraries and applications.
 - UI: A UI library contains only presentational components.
 - assets
+
+###### Data Access
+
+Data-access Libraries
+
+Data-access libraries contain REST or webSocket services that function as client-side delegate layers to server tier APIs.
+All files related to State management also reside in a data-access folder (by convention, they can be grouped under a +state folder under src/lib).
+
+####### Naming Convention
+
+data-access (if nested) or data-access-* (e.g. data-access-seatmap)
+
