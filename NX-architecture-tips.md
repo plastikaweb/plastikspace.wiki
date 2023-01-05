@@ -164,12 +164,18 @@ We recommend using prefixes and tags to denote type. We recommend limiting the n
 
 ###### Data Access
 
-Data-access Libraries
-
 Data-access libraries contain REST or webSocket services that function as client-side delegate layers to server tier APIs.
 All files related to State management also reside in a data-access folder (by convention, they can be grouped under a +state folder under src/lib).
 
-####### Naming Convention
+> Naming Convention
 
 data-access (if nested) or data-access-* (e.g. data-access-seatmap)
+
+###### UI
+
+A UI library is a collection of related presentational components. There are generally no services injected into these components (all of the data they need should come from Inputs).
+
+> Naming Convention
+
+ui (if nested) or ui-* (e.g., ui-buttons)
 
