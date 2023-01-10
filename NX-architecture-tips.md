@@ -109,14 +109,14 @@ To enforce access restrictions, Nx comes with its own linting rules. As usual, w
 
     The following invariants should hold true:
 
-        - a lib cannot depend on an app
-        - an app-specific library cannot depend on a lib from another app (e.g., "safe/" can only depend on libs from "safe/" or shared libs)
-        - a shared library cannot depend on an app-specific lib (e.g., "common-ui/" cannot depend on "safe/")
-        - a ui library cannot depend on a feature library or a data-access library.
-        - a utils library cannot depend on a feature library, data-access library, or component library.
-        - a data-access library cannot depend on a feature library or a component library.
-        - a project cannot have circular dependencies
-        - a project that lazy loads another project cannot import it directly.
+**        - a lib cannot depend on an app**
+        **- an app-specific library cannot depend on a lib from another app (e.g., "safe/" can only depend on libs from "safe/" or shared libs)**
+        **- a shared library cannot depend on an app-specific lib (e.g., "common-ui/" cannot depend on "safe/")**
+        **- a ui library cannot depend on a feature library or a data-access library.**
+        **- a utils library cannot depend on a feature library, data-access library, or component library.**
+        **- a data-access library cannot depend on a feature library or a component library.**
+        **- a project cannot have circular dependencies**
+        **- a project that lazy loads another project cannot import it directly.**
 
 <img width="626" alt="Captura de pantalla 2023-01-02 a les 9 45 12" src="https://user-images.githubusercontent.com/5324001/210209702-3e1a01fd-9774-4ae7-9bf8-fb5ace6be3bb.png">
 
@@ -135,7 +135,7 @@ Tags will be defined in a 2-dimensional matrix, with scopes as vertical columns 
 ##### Scopes
 
 > Scope relates to a logical grouping, business use-case, or domain. Examples of scope from our sample application are seatmap, booking, shared, and check-in. They contain libraries that manage a sub-domain of application logic.
-    We recommend using folder structure to denote scope.
+    **We recommend using folder structure to denote scope.**
     The following folder structure is an example scope hierarchy used to describe the seatmap feature:
     shared/
         seatmap/
@@ -151,7 +151,7 @@ The tag used in this library would be scope:shared, as this is the top-level sco
 ##### Types
 
 > Type relates to the contents of the library and indicates its purpose and usage. Examples of types are ui, data-access, and feature.
-We recommend using prefixes and tags to denote type. We recommend limiting the number of types to only the four described in the sections to follow.
+**We recommend using prefixes and tags to denote type**. We recommend limiting the number of types to only the four described in the sections to follow.
 
 > The tag for the seatmap feature library as in the previous example would now be scope:shared,type:feature.
 
