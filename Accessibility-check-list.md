@@ -4,6 +4,17 @@
 - http://webaim.org/standards/wcag/checklist
 - https://learn.udacity.com/courses/ud891
 
+## Main rules
+
+* Use semantic tags like nav, aside, main, section, fieldset, header, footer etc. instead of just using div and span’s.
+* Use the correct order for headings (h1-h6).
+* Use alt attribute on img element.
+* Use button’s for clickables. If a non-interactive element is used for the click event, make sure to add key events for keyboard accessibility.
+* Associate label with the form control.
+* Avoid positive tabindex .
+* Add captions for video and audio.
+
+
 ## Areas
 
 - focus
