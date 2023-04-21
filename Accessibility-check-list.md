@@ -4,6 +4,7 @@
 - http://webaim.org/standards/wcag/checklist
 - https://learn.udacity.com/courses/ud891
 - https://school.geekwall.in/p/a_ueM7P3/single-page-applications-angular-js-and-accessibility
+- https://angular.io/guide/accessibility
 
 ## Main rules
 
