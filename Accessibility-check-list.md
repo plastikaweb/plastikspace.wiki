@@ -15,6 +15,9 @@
 * Avoid positive tabindex .
 * Add captions for video and audio.
 
+## Helpers
+
+- https://tailwindcss.com/docs/screen-readers
 
 ## Areas
 
@@ -26,3 +29,4 @@
   - just use tabindex when needed if the DOM order does not do the work
   - don't use tabindex="-1" as it is confusing for screen readers and it is considered an anti-pattern
   - what to focus? interactive controls
+  - add skip link
