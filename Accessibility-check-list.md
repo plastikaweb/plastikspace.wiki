@@ -6,6 +6,7 @@
 - https://school.geekwall.in/p/a_ueM7P3/single-page-applications-angular-js-and-accessibility
 - https://angular.io/guide/accessibility
 - https://app.pluralsight.com/library/courses/web-accessibility-meeting-guidelines/table-of-contents
+- [Building accessible Angular apps](https://www.youtube.com/watch?v=d6FJg2MW-lI)
 
 ## Main rules
 
@@ -25,7 +26,15 @@
 
 - **Document structure**
   - use `<meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">` in `<head>`
-  - use relative CSS units rem / em (text could be zoomed up to 200%)
+  - use the `title` Routes property to have custom dynamic HTML title strategy.
+  - use relative CSS units rem / em (text could be zoomed up to 200%).
+  - use eslint rules.
+  - use CDK accessibility tools.
+<img width="616" alt="Captura de pantalla 2023-04-22 a les 12 31 34" src="https://user-images.githubusercontent.com/5324001/233778729-b8b0466a-0bca-4a00-9cd5-51b30716067d.png">
+
+  - forced-colors CSS query
+<img width="789" alt="Captura de pantalla 2023-04-22 a les 12 26 03" src="https://user-images.githubusercontent.com/5324001/233778445-3c4ef1ff-4a6e-4cf4-bb37-2d7683ba74eb.png">
+
   - landmarks: one per page: aside, header, main and footer
   - we can have more than one nav, normally inside another unique tag (nav inside aside, or nav inside footer)
   - nav: if we have more than one, label each one with aria-label. If one nav is for page navigation, tag this with "site", if it is for section navigation tag this with "page".
