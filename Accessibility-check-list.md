@@ -7,6 +7,7 @@
 - https://angular.io/guide/accessibility
 - https://app.pluralsight.com/library/courses/web-accessibility-meeting-guidelines/table-of-contents
 - [Building accessible Angular apps](https://www.youtube.com/watch?v=d6FJg2MW-lI)
+- [Angular Material #39 - CDK Accessibility](https://www.youtube.com/watch?v=OTysG586YSw)
 
 ## Main rules
 
