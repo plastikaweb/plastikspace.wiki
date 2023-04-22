@@ -26,19 +26,28 @@
 - **Document structure**
   - use `<meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">` in `<head>`
   - use relative CSS units rem / em (text could be zoomed up to 200%)
-  - landmarks: one per page : aside, header, main and footer
-  - we can have more than one nav, normally inside another unique tags (nav inside aside, or nav inside footer)
+  - landmarks: one per page: aside, header, main and footer
+  - we can have more than one nav, normally inside another unique tag (nav inside aside, or nav inside footer)
   - nav: if we have more than one, label each one with aria-label. If one nav is for page navigation, tag this with "site", if it is for section navigation tag this with "page".
   - use headers in order: h1 (just one per page), h2, h3, h4 ...
+  - Use list tags.
+  - Use alt attr with images.
+  - Consider adding a sitemap, especially in large sites.
+
+- **Forms**
+  - Search forms should have role="search", and input search forms type="search".
+
+- **Links**
+  - Add context, and descriptive links text. Especially with links of type "Read more..." style, which has no meaning for screen readers. Use CSS hidden text if needed to add context.
 
 - **Focus**
   - tab order + arrow keys is ok?
   - implicitly focusable on inputs, buttons, and selects
     - automatically in the tab order
     - built-in keyboard event handling
-  - just use tabindex when needed if the DOM order does not do the work
+  - use tabindex when needed if the DOM order does not do the work
   - don't use tabindex="-1" as it is confusing for screen readers and it is considered an anti-pattern
-  - what to focus? interactive controls
-  - add skip link
+  - what to focus on? interactive controls
+  - add skip link.
 
 
