@@ -29,9 +29,9 @@
   - use the `title` Routes property to have custom dynamic HTML title strategy.
   - use relative CSS units rem / em (text could be zoomed up to 200%).
   - use eslint rules.
-  - use CDK/a11y tools.
+  - use CDK/a11y tools.  
     <img width="616" alt="Captura de pantalla 2023-04-22 a les 12 31 34" src="https://user-images.githubusercontent.com/5324001/233778729-b8b0466a-0bca-4a00-9cd5-51b30716067d.png">
-  - forced-colors CSS query
+  - forced-colors CSS query.  
     <img width="789" alt="Captura de pantalla 2023-04-22 a les 12 26 03" src="https://user-images.githubusercontent.com/5324001/233778445-3c4ef1ff-4a6e-4cf4-bb37-2d7683ba74eb.png">
   - landmarks: one per page: aside, header, main and footer
   - we can have more than one nav, normally inside another unique tag (nav inside aside, or nav inside footer)
