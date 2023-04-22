@@ -24,7 +24,7 @@
 ## Areas
 
 - **Document structure**
-  - use <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no"> in <head>
+  - use `<meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">` in `<head>`
   - use relative CSS units rem / em (text could be zoomed up to 200%)
   - landmarks: one per page : aside, header, main and footer
   - we can have more than one nav, normally inside another unique tags (nav inside aside, or nav inside footer)
