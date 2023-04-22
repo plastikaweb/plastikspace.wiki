@@ -5,6 +5,7 @@
 - https://learn.udacity.com/courses/ud891
 - https://school.geekwall.in/p/a_ueM7P3/single-page-applications-angular-js-and-accessibility
 - https://angular.io/guide/accessibility
+- https://app.pluralsight.com/library/courses/web-accessibility-meeting-guidelines/table-of-contents
 
 ## Main rules
 
