@@ -6,6 +6,7 @@
 - https://school.geekwall.in/p/a_ueM7P3/single-page-applications-angular-js-and-accessibility
 - https://angular.io/guide/accessibility
 - https://dev.to/angular/angular-eslint-rules-for-keyboard-accessibility-236f
+- [[Meeting Web Accessibility Guidelines (Section 508/ WCAG 2.1)](https://app.pluralsight.com/courses/4fd6f17e-022e-4461-9b82-c8a9c05c02b4/table-of-contents)](https://app.pluralsight.com/course-player?clipId=b320dfc6-3a6a-43b8-b484-d52caf76feb7)
 
 ## Main rules
 
