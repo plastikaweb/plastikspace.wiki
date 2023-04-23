@@ -24,6 +24,19 @@
 - https://tailwindcss.com/docs/screen-readers
 
 ## Areas
+- document structure
+  - use DOCTYPE.
+  - use lang attr in HTML tag.
+  - meta viewport to allow zoom: `<meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">`.
+  - landmarks: header footer main aside.
+  - for more than one nav, 
+- tables
+  - use caption to describe the table contents.
+  - use scope attr (col | row).
+  - use thead and body.
+
+- forms
+  - use labels attached to input names.
 
 - focus
   - tab order + arrow keys is ok?
