@@ -7,6 +7,7 @@
 - https://angular.io/guide/accessibility
 - https://dev.to/angular/angular-eslint-rules-for-keyboard-accessibility-236f
 - [Meeting Web Accessibility Guidelines (Section 508/ WCAG 2.1)](https://app.pluralsight.com/courses/4fd6f17e-022e-4461-9b82-c8a9c05c02b4/table-of-contents)
+- [ Building accessible Angular apps ](https://www.youtube.com/watch?v=d6FJg2MW-lI)
 
 ## Main rules
 
