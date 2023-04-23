@@ -8,6 +8,13 @@
 - https://dev.to/angular/angular-eslint-rules-for-keyboard-accessibility-236f
 - [Meeting Web Accessibility Guidelines (Section 508/ WCAG 2.1)](https://app.pluralsight.com/courses/4fd6f17e-022e-4461-9b82-c8a9c05c02b4/table-of-contents)
 - [ Building accessible Angular apps ](https://www.youtube.com/watch?v=d6FJg2MW-lI)
+- https://dev.to/alfredoperez/learnings-from-accessibility-workshop-from-enterprise-ng-2020-2k57
+- https://dev.to/mattnmoore/angular-accessibility-and-you-12g9
+- https://indepth.dev/posts/1152/angular-a11y-11-tips-on-how-to-make-your-apps-more-accessible
+- https://medium.com/angular-in-depth/make-your-angular-application-accessible-for-everybody-2e5e8e402387
+- https://netbasal.com/accessibility-made-easy-with-angular-cdk-1caaf3d98de2
+- https://medium.com/productops/preventing-accessibility-regressions-in-angular-fd29bef6d55e
+- https://dev.to/anfibiacreativa/become-an-a11y-advocate-in-the-battle-for-an-inclusive-internet-part1-27cl
 
 ## Main rules
 
@@ -27,9 +34,22 @@
 - document structure
   - use DOCTYPE.
   - use lang attr in HTML tag.
-  - meta viewport to allow zoom: `<meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">`.
-  - landmarks: header footer main aside.
-  - for more than one nav, 
+  - use title, dynamic using ng title strategy.
+  - IE use latest document compatibility `<meta http-equiv="x-ua-compatible" content="ie=edge">`.
+  - meta viewport to allow zoom: `<meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">`. zoom must be allowed up to 200%.
+  - text size uses em or rem.
+  - landmarks: header footer main aside. One per page.
+  - for more than one nav, use aria-label ('site' for main site nav | 'page' for section-related nav).
+  - use lists.
+  - use heading:
+   - in order: h1, h2, h3, h4.
+   - don`t skip heading: an h3 should be under an h2 and this should be under an h1.
+   - just one h1 per page.
+   - add a sitemap, for complex sites.
+   - links must have context and be descriptive. Avoid "read more..." example links text.
+   - add skip link.
+  
+
 - tables
   - use caption to describe the table contents.
   - use scope attr (col | row).
@@ -37,6 +57,8 @@
 
 - forms
   - use labels attached to input names.
+  - add role to form: "search" for search form.
+  - add input type attr.
 
 - focus
   - tab order + arrow keys is ok?
@@ -45,6 +67,5 @@
     - built-in keyboard event handling
   - just use tabindex when needed if the DOM order does not do the work
   - don't use tabindex="-1" as it is confusing for screen readers and it is considered an anti-pattern
-  - what to focus? interactive controls
-  - add skip link
-  - modals and keyboard traps
+  - what to focus? interactive controls.
+  - modals and keyboard traps.
