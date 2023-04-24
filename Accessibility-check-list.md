@@ -31,7 +31,7 @@
 - https://tailwindcss.com/docs/screen-readers
 
 ## Areas
-- document structure
+- document structure and semantics
   - use DOCTYPE.
   - use lang attr in HTML tag.
   - use title, dynamic using ng title strategy.
