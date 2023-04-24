@@ -68,10 +68,13 @@
   - SVG: 
     - add role="img" for semantics.
     - use the <title> and <desc> for expanded content if necessary in conjunction with aria-labelledby.
-    ```<svg role="img" aria-labelledby="twitter-title">
+
+    ```html
+      <svg role="img" aria-labelledby="twitter-title">
         <title id="twitter-title">Follow on Twitter</title>
         <path ....>
-       </svg>```
+       </svg>
+     ```
 
 - focus
   - tab order + arrow keys is ok?
