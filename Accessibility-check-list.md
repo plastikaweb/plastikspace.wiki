@@ -57,8 +57,21 @@
 
 - forms
   - use labels attached to input names.
-  - add role to form: "search" for search form.
+  - add a role to form: "search" for search form.
   - add input type attr.
+  - use fieldset and legend to describe the form or parts de form purpose.
+  - add novalidate to form. Use your own validation.
+
+- images
+  - always add alt attr to describe the meaning of images. If an image is decorative, use an empty alt attr.
+  - bg images: add hidden test description inside the tag with bg image.
+  - SVG: 
+    - add role="img" for semantics.
+    - use the <title> and <desc> for expanded content if necessary in conjunction with aria-labelledby.
+    ```<svg role="img" aria-labelledby="twitter-title">
+        <title id="twitter-title">Follow on Twitter</title>
+        <path ....>
+       </svg>```
 
 - focus
   - tab order + arrow keys is ok?
