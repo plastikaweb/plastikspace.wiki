@@ -16,6 +16,10 @@
 - https://medium.com/productops/preventing-accessibility-regressions-in-angular-fd29bef6d55e
 - https://dev.to/anfibiacreativa/become-an-a11y-advocate-in-the-battle-for-an-inclusive-internet-part1-27cl
 
+## Helpers
+
+- https://tailwindcss.com/docs/screen-readers
+
 ## Main rules
 
 * Use semantic tags like nav, aside, main, section, fieldset, header, footer etc. instead of just using div and span’s.
@@ -24,13 +28,11 @@
 * Use button’s for clickables. If a non-interactive element is used for the click event, make sure to add key events for keyboard accessibility.
 * Associate label with the form control.
 * Avoid positive tabindex .
+# Visual order should match DOM order.
 * Add captions for video and audio.
 
-## Helpers
-
-- https://tailwindcss.com/docs/screen-readers
-
 ## Areas
+
 - document structure and semantics
   - use DOCTYPE.
   - use lang attr in HTML tag.
@@ -85,3 +87,7 @@
   - don't use tabindex="-1" as it is confusing for screen readers and it is considered an anti-pattern
   - what to focus? interactive controls.
   - modals and keyboard traps.
+
+- Mobile devices
+  - Content is visible at any device orientation.
+  - All gestures can be operated with a single pointer.
