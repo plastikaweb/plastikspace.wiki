@@ -15,6 +15,7 @@
 - https://netbasal.com/accessibility-made-easy-with-angular-cdk-1caaf3d98de2
 - https://medium.com/productops/preventing-accessibility-regressions-in-angular-fd29bef6d55e
 - https://dev.to/anfibiacreativa/become-an-a11y-advocate-in-the-battle-for-an-inclusive-internet-part1-27cl
+- [Build more accessible apps in Angular](https://www.youtube.com/watch?v=Gm_bD1abFXI)
 
 ## Helpers
 
