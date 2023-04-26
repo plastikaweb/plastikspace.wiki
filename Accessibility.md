@@ -29,7 +29,7 @@
 * Use button’s for clickables. If a non-interactive element is used for the click event, make sure to add key events for keyboard accessibility.
 * Associate label with the form control.
 * Avoid positive tabindex .
-# Visual order should match DOM order.
+* Visual order should match DOM order.
 * Add captions for video and audio.
 
 ## Areas
@@ -49,8 +49,9 @@
    - don`t skip heading: an h3 should be under an h2 and this should be under an h1.
    - just one h1 per page.
    - add a sitemap, for complex sites.
-   - links must have context and be descriptive. Avoid "read more..." example links text.
-   - add skip link.
+ - use link always as a "link" (must always have an `href` attr). If not, use a button to dispatch actions using native button events. 
+ - links must have context and be descriptive. Avoid "read more..." example links text.
+ - add skip link.
   
 
 - tables
@@ -89,6 +90,8 @@
   - what to focus? interactive controls.
   - modals and keyboard traps.
 
-- Mobile devices
+- mobile devices
   - Content is visible at any device orientation.
   - All gestures can be operated with a single pointer.
+
+- navigation
