@@ -2,6 +2,7 @@
 
 - https://www.w3.org/TR/WCAG20/
 - http://webaim.org/standards/wcag/checklist
+- [Build more accessible Angular apps](https://codelabs.developers.google.com/angular-a11y#0)
 - https://learn.udacity.com/courses/ud891
 - https://school.geekwall.in/p/a_ueM7P3/single-page-applications-angular-js-and-accessibility
 - https://angular.io/guide/accessibility
