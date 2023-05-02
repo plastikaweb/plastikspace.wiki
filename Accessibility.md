@@ -52,7 +52,7 @@
    - add a sitemap, for complex sites.
  - use link always as a "link" (must always have an `href` attr). If not, use a button to dispatch actions using native button events. 
  - links must have context and be descriptive. Avoid "read more..." example links text.
- - add skip link.
+** - add skip link.**
   
 
 - tables
@@ -64,7 +64,7 @@
   - use labels attached to input names.
   - add a role to form: "search" for search form.
   - add input type attr.
-  - use fieldset and legend to describe the form or parts de form purpose.
+**  - use fieldset and legend to describe the form or parts de form purpose.**
   - add novalidate to form. Use your own validation.
 
 - images
