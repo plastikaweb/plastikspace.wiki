@@ -47,7 +47,7 @@
   - use lists.
   - use heading:
    - in order: h1, h2, h3, h4.
-   - don`t skip heading: an h3 should be under an h2 and this should be under an h1.
+   - don`t skip the heading: an h3 should be under an h2 and this should be under an h1.
    - just one h1 per page.
    - add a sitemap, for complex sites.
  - use link always as a "link" (must always have an `href` attr). If not, use a button to dispatch actions using native button events. 
@@ -62,7 +62,7 @@
 
 - forms
   - use labels attached to input names.
-  - add a role to form: "search" for search form.
+  - add a role to form: "search" for the search form.
   - add input type attr.
 **  - use fieldset and legend to describe the form or parts de form purpose.**
   - add novalidate to form. Use your own validation.
@@ -88,7 +88,7 @@
     - built-in keyboard event handling
   - just use tabindex when needed if the DOM order does not do the work
   - don't use tabindex="-1" as it is confusing for screen readers and it is considered an anti-pattern
-  - what to focus? interactive controls.
+  - what to focus on? interactive controls.
   - modals and keyboard traps.
 
 - mobile devices
@@ -96,3 +96,8 @@
   - All gestures can be operated with a single pointer.
 
 - navigation
+
+## Testing
+
+- linting
+see https://github.com/angular-eslint/angular-eslint & https://dev.to/sandikbarr/series/20450 & https://www.deque.com/blog/writing-automated-tests-accessibility/
