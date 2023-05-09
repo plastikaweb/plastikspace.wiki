@@ -99,5 +99,8 @@
 
 ## Testing
 
-- linting
-see https://github.com/angular-eslint/angular-eslint & https://dev.to/sandikbarr/series/20450 & https://www.deque.com/blog/writing-automated-tests-accessibility/
+- listing
+  - https://github.com/angular-eslint/angular-eslint
+  - https://dev.to/sandikbarr/series/20450
+  - https://www.deque.com/blog/writing-automated-tests-accessibility/
+  - https://marcysutton.github.io/a11y-testing-with-angular/#/
