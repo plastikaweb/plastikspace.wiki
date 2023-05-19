@@ -1,4 +1,4 @@
-#CSS Strategy
+# CSS Strategy and good practices
 
 ## SMACSS
 
