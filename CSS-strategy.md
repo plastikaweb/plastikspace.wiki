@@ -18,4 +18,4 @@ We are using `Scalable Modular Architecture for CSS`.
 
 - **State**. State changing for elements. Like a module variation but indicate a javascript dependency. Some examples would be interactive elements state (hover, active, default, disable).
 
-- **Theme**. 
+- **Theme**. Global theme styling skins that could be change on-the-fly. Examples could be dark, clear, or different material themes. Normally we change the base colors (primary, secondary at least), some decorative images, typography (specially with different languages). Usually aren't needed.
