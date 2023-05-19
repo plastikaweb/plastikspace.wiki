@@ -2,7 +2,7 @@
 
 ## SMACSS
 
-We are using `Scalable Modular Architecture for CSS`.
+We are using [`Scalable Modular Architecture for CSS`](http://smacss.com/).
 
 ### Categorization
 
