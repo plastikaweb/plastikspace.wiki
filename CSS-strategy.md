@@ -26,7 +26,7 @@ We are applying some [`Scalable Modular Architecture for CSS`](http://smacss.com
 
 ### Naming
 
-- **layout names**. We could use `layout-{description|action}` to name different layout parts.
+- **layout names**. We could use `layout-{description}` to name different layout parts if needed. Most styling for the layout should come from `tailwindCSS` classes applied directly in `HTML`. If we have to duplicate the same styling for different components, it could be a sign that a refactor is needed in order to be `DRY`.
 - **module names**. From a base description, we could add new unique property identifiers.
   ```css
      .btn {}
@@ -34,4 +34,10 @@ We are applying some [`Scalable Modular Architecture for CSS`](http://smacss.com
      .btn-sm {}
      .btn-default {}
      .btn-search {}
+   ```
+- **state names**. Same.
+  ```css
+     .btn {}
+     .btn-is-active {}
+     .btn-is-disabled {}
    ```
