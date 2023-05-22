@@ -1,8 +1,12 @@
 # CSS Strategy and good practices
 
+## TailwindCSS
+
+## Angular Material
+
 ## SMACSS
 
-We are using [`Scalable Modular Architecture for CSS`](http://smacss.com/).
+We are applying some [`Scalable Modular Architecture for CSS`](http://smacss.com/) features.
 
 ### Categorization
 
@@ -13,9 +17,21 @@ We are using [`Scalable Modular Architecture for CSS`](http://smacss.com/).
 - **Layout**. Main design containing elements. Elements affected are the header, content (main), sidebar, footer, and grid system if used.
 
 - **Module**. Content pieces. Tabs, buttons, lists, tables. These are the majority of the site elements.
-  - Submodules. We must figure out if a module is growing in complexity and split it into submodules. Maybe different button styling, or variations on any module component.
+  - Submodules. We must determine if a module is growing in complexity and split it into submodules. Different button styling, or variations on any module component.
   - Child components. We must have just the essential styles attached to a UI angular component.
 
 - **State**. State changing for elements. Like a module variation but indicate a javascript dependency. Some examples would be interactive elements state (hover, active, default, disable).
 
-- **Theme**. Global theme styling skins that could be change on-the-fly. Examples could be dark, clear, or different material themes. Normally we change the base colors (primary, secondary at least), some decorative images, typography (specially with different languages). Usually aren't needed.
+- **Theme**. Global theme styling skins that could be changed on-the-fly. Examples could be dark, clear, or different material themes. Normally we change the base colors (primary, secondary at least), some decorative images, typography (especially with different languages). Usually aren't needed.
+
+### Naming
+
+- **layout names**. We could use `layout-{description|action}` to name different layout parts.
+- **module names**. From a base description, we could add new unique property identifiers.
+  ```css
+     .btn {}
+     .btn-lg {}
+     .btn-sm {}
+     .btn-default {}
+     .btn-search {}
+   ```
