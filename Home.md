@@ -1,1 +1,1 @@
-Welcome to the plastikspace wiki!
+- [Accessibility](./accessibility.md)
