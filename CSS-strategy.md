@@ -97,6 +97,9 @@ module.exports = {
 };
 
 ```
+- We use the inline class styling by default.
+- If some component needs a combination of tailwindCSS classes and we need to repeat it, we'll create a custom class using the tailwindCSS classes combination needed.
+- To more strict control of styling for a concrete component, we will use CSS variables to override their default values for each app.
 
 ## Angular Material
 
