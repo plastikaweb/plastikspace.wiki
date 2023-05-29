@@ -2,7 +2,7 @@
 
 ## TailwindCSS
 
-We are using tailwindCSS for main class styling. We extend the base tailwind.config.js file for each project declaring the color, spacing an other CSS vars for this specific project.
+We are using tailwindCSS for main class styling. We extend the base tailwind.config.js file for each project declaring the color, text sizing, spacing an other needed CSS vars for this specific project.
 
 ```javascript
 // BASE tailwindCSS configuration file example
