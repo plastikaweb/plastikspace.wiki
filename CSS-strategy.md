@@ -103,6 +103,8 @@ module.exports = {
 
 ## Angular Material
 
+As we are using angular material components and utilities just for having a consistent set of components with their features, we'll use tailwindCSS to add styling on top of it.
+
 ## SMACSS
 
 We are applying some [`Scalable Modular Architecture for CSS`](http://smacss.com/) features.
