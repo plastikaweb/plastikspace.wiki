@@ -1,1 +1,1 @@
-- [Accessibility](./accessibility.md)
+- [Accessibility](Accessibility.md)
