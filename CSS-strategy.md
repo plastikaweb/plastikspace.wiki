@@ -145,12 +145,14 @@ We are applying some [`Scalable Modular Architecture for CSS`](http://smacss.com
 
 ### Depth of Applicability
 
-Avoid more than 3 levels deep on selectors.
+- Avoid more than 3 levels deep on selectors. 
+- Use fewer selectors, preferably one.
+- Use child selectors to limit depth.
 
 ```css
-<!-- bad -->
+# bad
 #comments .comment .meta .name {}
 
 <!-- good -->
-#comments .name {}
+.meta > .name {}
 ```
