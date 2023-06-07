@@ -148,9 +148,9 @@ We are applying some [`Scalable Modular Architecture for CSS`](http://smacss.com
 Avoid more than 3 levels deep on selectors.
 
 ```css
-// bad
+<!-- bad -->
 #comments .comment .meta .name {}
 
-// good
+<!-- good -->
 #comments .name {}
 ```
