@@ -2,7 +2,7 @@
 
 ## TailwindCSS
 
-We are using tailwindCSS for main class styling. We extend the base tailwind.config.js file for each project declaring the color, text sizing, spacing an other needed CSS vars for this specific project.
+We are using tailwindCSS for main class styling. We extend the base tailwind.config.js file for each project declaring the color, text sizing, spacing and other needed CSS vars for this specific project.
 
 ```javascript
 // BASE tailwindCSS configuration file example
@@ -103,7 +103,7 @@ module.exports = {
 
 ## Angular Material
 
-As we are using angular material components and utilities just for having a consistent set of components with their features, we'll use tailwindCSS to add styling on top of it.
+As we are using angular material components and utilities just for having a consistent set of parts with their features, we'll use tailwindCSS to add styling on top of it.
 
 ## SMACSS
 
@@ -113,13 +113,13 @@ We are applying some [`Scalable Modular Architecture for CSS`](http://smacss.com
 
 <img width="671" alt="Captura de pantalla 2023-05-19 a les 9 54 10" src="https://github.com/plastikaweb/plastikspace/assets/5324001/d3a97841-fd5a-4f59-9c2f-d294430c1023">
 
-- **Base styles**. Regular element selectors. NO classes nor IDs. Things like main HTML, body, header styles, etc. No reset CSS, no normalize. We are using tailwind to accomplish this with `@tailwind base;`.
+- **Base styles**. Regular element selectors. NO classes nor IDs. Things like main HTML, body, button, input, lists, links, table, header styles, etc. No reset CSS, no normalize. We are using tailwind to accomplish this with `@tailwind base;`. The styles should be incremental, so at this point, we must use very basic styling that could be incremented with other categories' styles.
 
 - **Layout**. Main design containing elements. Elements affected are the header, content (main), sidebar, footer, and grid system if used.
 
 - **Module**. Content pieces. Tabs, buttons, lists, tables. These are the majority of the site elements.
   - Submodules. We must determine if a module is growing in complexity and split it into submodules. Different button styling, or variations on any module component.
-  - Child components. We must have just the essential styles attached to a UI angular component.
+  - Child components. We must have just the basic styles attached to a UI angular component.
 
 - **State**. State changing for elements. Like a module variation but indicate a javascript dependency. Some examples would be interactive elements state (hover, active, default, disable).
 
@@ -142,3 +142,15 @@ We are applying some [`Scalable Modular Architecture for CSS`](http://smacss.com
      .btn-is-active {}
      .btn-is-disabled {}
    ```
+
+### Depth of Applicability
+
+Avoid more than 3 levels deep on selectors.
+
+```css
+// bad
+#comments .comment .meta .name {}
+
+// good
+#comments .name {}
+```
