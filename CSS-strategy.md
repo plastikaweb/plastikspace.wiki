@@ -150,9 +150,14 @@ We are applying some [`Scalable Modular Architecture for CSS`](http://smacss.com
 - Use child selectors to limit depth.
 
 ```css
-# bad
+<!-- bad -->
 #comments .comment .meta .name {}
 
 <!-- good -->
-.meta > .name {}
+.comment-author {}
+.comment-number > a {}
+
+a { color: #aaaaaa }
+.nav > a { color: #333 }
+.callout > a { color: #666 }
 ```
