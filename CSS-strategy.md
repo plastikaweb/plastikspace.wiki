@@ -252,6 +252,8 @@ In this case, there is no need to call any button classes including the "nav" fr
 
 ## Useful links
 
+- [tailwindCSS](https://tailwindcss.com/)
+- [Angular Material](https://material.angular.io/)
 - [How to Organize CSS | Beginners BEM tutorial](https://www.youtube.com/watch?v=MNPdifWAAa4)
 - [CSS Variable Secrets | Lea Verou | CSS Day 2022](https://www.youtube.com/watch?v=ZuZizqDF4q8&list=PLjnstNlepBvNqk-CeIgptyQFhZY0s5Ubp&index=21)
 - [Ordering CSS for Everyone](https://modernweb.com/ordering-css/)
