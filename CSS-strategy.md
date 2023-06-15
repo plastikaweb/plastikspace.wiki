@@ -162,5 +162,53 @@ a { color: #aaaaaa }
 .callout > a { color: #666 }
 ```
 
-## CSS vars
+## BEM and CSS vars
+
+- Use header comments to divide different styles in the same file.
+
+```css
+/* BLOCKS */
+
+/* MODIFIERS */
+```
+
+- Sort properties in a logical order by related ones and later alphabetically [ABCSS](https://modernweb.com/ordering-css/).
+- Use a naming convention methodology: [BEM](https://getbem.com/introduction/).
+
+### Modifiers
+Use a modifier to incrementally style changes (separator: '--').
+
+```css
+.btn {
+  width: 100px;
+  height: 100px;
+  border-radius: 15px;
+}
+
+/* modifiers */
+.btn--secondary {
+  background_color: navy;
+}
+
+.btn--lean {
+  transform: skewX(-10deg);
+}
+
+.btn--border {
+  border: 1px solid black;
+}
+
+.btn--border-lg {
+ border: 5px solid whitesmoke;
+}
+```
+
+## Useful links
+
+- [How to Organize CSS | Beginners BEM tutorial](https://www.youtube.com/watch?v=MNPdifWAAa4)
+- [CSS Variable Secrets | Lea Verou | CSS Day 2022](https://www.youtube.com/watch?v=ZuZizqDF4q8&list=PLjnstNlepBvNqk-CeIgptyQFhZY0s5Ubp&index=21)
+- [Ordering CSS for Everyone](https://modernweb.com/ordering-css/)
+- [BEM](https://getbem.com/introduction/)
+
+
 
