@@ -168,14 +168,63 @@ a { color: #aaaaaa }
 
 ```css
 /* BLOCKS */
-
+CSS...
 /* MODIFIERS */
+CSS...
 ```
 
 - Sort properties in a logical order by related ones and later alphabetically [ABCSS](https://modernweb.com/ordering-css/).
 - Use a naming convention methodology: [BEM](https://getbem.com/introduction/).
 
+### Blocks
+
+A block is an independent entity with its own meaning that represents a piece of the interface on a page.
+
+Examples of blocks include:
+
+*     a heading
+*     a button
+*     a navigation menu
+
+Use a block to incrementally style related elements (separator: '__').
+
+```css
+.header {
+  background: black;
+}
+
+.header__title {
+  color: navy;
+}
+
+.header__nav {
+  display: flex;
+}
+```
+
+```html
+<header class="header">
+  <h1 class="header__h1">Little Taco Shop</h1>
+  <nav class="header__nav">
+    <ul class="header__ul">
+      <li><a href="/">Home</a></li>
+      <li><a href="/#menu">Menu</a></li>
+    </ul>
+  </nav>
+</header>
+```
+
+### Elements
+
+An element is a part of a block, tied to it semantically and functionally. It has no meaning outside of the block it belongs to. Not all blocks have elements.
+
+Examples of elements include:
+
+*     a navigation menu (block) that contains menu items;
+*     a table (block) that contains rows, cells, and headings.
+
 ### Modifiers
+
 Use a modifier to incrementally style changes (separator: '--').
 
 ```css
@@ -203,12 +252,27 @@ Use a modifier to incrementally style changes (separator: '--').
 }
 ```
 
+You can combine B and M syntaxes, for example:
+
+```html
+<header class="header">
+  <h1 class="header__title">Little Taco Shop</h1>
+  <nav class="header__nav">
+    <button class="header__btn">A</button>
+    <button class="header__btn header__btn--secondary">A</button>
+    <button class="header__btn header__btn--border-lg">A</button>
+  </nav>
+</header>
+```
+In this case, there is no need to call any button classes including the "nav" fragment.
+
 ## Useful links
 
 - [How to Organize CSS | Beginners BEM tutorial](https://www.youtube.com/watch?v=MNPdifWAAa4)
 - [CSS Variable Secrets | Lea Verou | CSS Day 2022](https://www.youtube.com/watch?v=ZuZizqDF4q8&list=PLjnstNlepBvNqk-CeIgptyQFhZY0s5Ubp&index=21)
 - [Ordering CSS for Everyone](https://modernweb.com/ordering-css/)
 - [BEM](https://getbem.com/introduction/)
+- [Scaling Down The BEM Methodology For Small Projects](https://www.smashingmagazine.com/2014/07/bem-methodology-for-small-projects/)
 
 
 
