@@ -161,3 +161,6 @@ a { color: #aaaaaa }
 .nav > a { color: #333 }
 .callout > a { color: #666 }
 ```
+
+## CSS vars
+
