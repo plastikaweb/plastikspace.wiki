@@ -207,6 +207,8 @@ Examples of elements include:
 
 ### Modifiers
 
+Modifiers are flags set on blocks or elements; they define properties or states. They may be boolean (for example, visible: true or false) or key-value pairs (size: large, medium, small) — somewhat similar to HTML attributes, but not exactly the same. Multiple modifiers are allowed on a single item if they represent different properties.
+
 Use a modifier to incrementally style changes (separator: '--').
 
 ```css
@@ -246,7 +248,7 @@ You can combine B and M syntaxes, for example:
   </nav>
 </header>
 ```
-In this case, there is no need to call any button classes including the "nav" fragment.
+In this case, there is no need to call any button classes including the "nav" fragment, it should just refer to the main container, header.
 
 ## Useful links
 
