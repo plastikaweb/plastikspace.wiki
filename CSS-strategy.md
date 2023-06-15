@@ -125,24 +125,6 @@ We are applying some [`Scalable Modular Architecture for CSS`](http://smacss.com
 
 - **Theme**. Global theme styling skins that could be changed on-the-fly. Examples could be dark, clear, or different material themes. Normally we change the base colors (primary, secondary at least), some decorative images, typography (especially with different languages). Usually aren't needed.
 
-### Naming
-
-- **layout names**. We could use `layout-{description}` to name different layout parts if needed. Most styling for the layout should come from `tailwindCSS` classes applied directly in `HTML`. If we have to duplicate the same styling for different components, it could be a sign that a refactor is needed in order to be `DRY`.
-- **module names**. From a base description, we could add new unique property identifiers.
-  ```css
-     .btn {}
-     .btn-lg {}
-     .btn-sm {}
-     .btn-default {}
-     .btn-search {}
-   ```
-- **state names**. Same.
-  ```css
-     .btn {}
-     .btn-is-active {}
-     .btn-is-disabled {}
-   ```
-
 ### Depth of Applicability
 
 - Avoid more than 3 levels deep on selectors. 
