@@ -264,6 +264,7 @@ In this case, there is no need to call any button classes including the "nav" fr
 - [BEM](https://getbem.com/introduction/)
 - [Scaling Down The BEM Methodology For Small Projects](https://www.smashingmagazine.com/2014/07/bem-methodology-for-small-projects/)
 - [APRENDE a usar la METODOLOGÍA BEM](https://www.youtube.com/watch?v=6LUz0MnNCiA)
+- [Why I use the BEM naming convention for my CSS](https://www.youtube.com/watch?v=SLjHSVwXYq4)
 
 
 
