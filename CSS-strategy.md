@@ -160,15 +160,16 @@ CSS...
 
 ### Blocks
 
-A block is an independent entity with its own meaning that represents a piece of the interface on a page.
+A block is an independent and reusable entity with its own meaning that represents a piece of the interface on a page.
 
 Examples of blocks include:
 
-*     a heading
-*     a button
-*     a navigation menu
+* a heading
+* a button
+* a navigation menu
+* a card
 
-Use a block to incrementally style related elements (separator: '__').
+Use a block to incrementally style related child elements (separator: '__').
 
 ```css
 .header {
@@ -202,8 +203,11 @@ An element is a part of a block, tied to it semantically and functionally. It ha
 
 Examples of elements include:
 
-*     a navigation menu (block) that contains menu items;
-*     a table (block) that contains rows, cells, and headings.
+* a navigation menu (block) that contains menu items;
+* a table (block) that contains rows, cells, and headings.
+* a social links menu (block) that contains social icon items and logos.
+
+<img width="928" alt="Captura de pantalla 2023-06-17 a les 11 34 54" src="https://github.com/plastikaweb/plastikspace/assets/5324001/89aec909-1e14-47fd-8f67-c96aa02089b5">
 
 ### Modifiers
 
@@ -259,6 +263,7 @@ In this case, there is no need to call any button classes including the "nav" fr
 - [Ordering CSS for Everyone](https://modernweb.com/ordering-css/)
 - [BEM](https://getbem.com/introduction/)
 - [Scaling Down The BEM Methodology For Small Projects](https://www.smashingmagazine.com/2014/07/bem-methodology-for-small-projects/)
+- [APRENDE a usar la METODOLOGÍA BEM](https://www.youtube.com/watch?v=6LUz0MnNCiA)
 
 
 
