@@ -1,1 +1,1 @@
-plastikaweb (c) 2022-2023
+plastikaweb (c) 2022-2024
