@@ -1,1 +1,0 @@
-- [Especificació Tècnica: Arquitectura d'Usuaris i Rols (PocketBase)](Eco-Store-‐-Especificació-Tècnica:-Arquitectura-d'Usuaris-i-Rols-(PocketBase))
